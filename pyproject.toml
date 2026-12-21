@@ -1,0 +1,23 @@
+[project]
+name = "rag-prototype"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Pedro Leandro", email = "pedrolcsilva10@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "fastapi[standard]",
+    "chromadb-client==1.5.9",
+    "ollama",
+    "psycopg[binary]",
+    "pypdf",
+]
+
+[project.scripts]
+rag-prototype = "rag_prototype:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
